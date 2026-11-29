@@ -39,7 +39,7 @@ Untuk demo tim lokal, akun admin dapat memakai email `admin@jtponsel.local`. Atu
 ```dotenv
 ADMIN_NAME="Store admin"
 ADMIN_EMAIL=admin@jtponsel.local
-ADMIN_PASSWORD=
+ADMIN_PASSWORD=admin
 ```
 
 Isi `ADMIN_PASSWORD` secara lokal dengan kata sandi acak sebelum menjalankan seeder, lalu bagikan hanya melalui password manager atau kanal aman lain. Jangan menaruh kata sandi admin di README, source code, atau commit Git; riwayat Git dan salinan repository dapat tetap menyimpannya meskipun file kemudian diedit. Jangan gunakan akun demo ini di production.
